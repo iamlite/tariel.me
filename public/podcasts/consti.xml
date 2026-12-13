@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Constitutional Law Review</title>
+    <link>https://tariel.me/podcasts/consti.xml</link>
+    <atom:link href="https://tariel.me/podcasts/consti.xml" rel="self" type="application/rss+xml" />
+    <description>Alfred teaches Zeke constitutional law. Exam review on the Constitution Act, 1867: division of powers, characterization, classification, POGG, and the doctrines that decide which level of government gets to make the law.</description>
+    <language>en</language>
+    <itunes:author>Tariel Davidashvili</itunes:author>
+    <itunes:owner>
+      <itunes:name>Tariel Davidashvili</itunes:name>
+    </itunes:owner>
+    <itunes:explicit>true</itunes:explicit>
+    <itunes:image href="https://tariel.me/podcasts/consti/cover.png" />
+    <image>
+      <url>https://tariel.me/podcasts/consti/cover.png</url>
+      <title>Constitutional Law Review</title>
+      <link>https://tariel.me/podcasts/consti.xml</link>
+    </image>
+    <itunes:category text="Education" />
+    <item>
+      <title>Episode 1 — Foundations and Roadmap</title>
+      <description>Foundations and the roadmap: how a division of powers problem runs, from characterization to classification to the doctrines that resolve the fight between section 91 and section 92.</description>
+      <pubDate>Sun, 13 Dec 2026 04:08:58 GMT</pubDate>
+      <guid isPermaLink="false">https://tariel.me/podcasts/consti/ep1-foundations-and-roadmap.mp3</guid>
+      <enclosure url="https://tariel.me/podcasts/consti/ep1-foundations-and-roadmap.mp3" length="35836461" type="audio/mpeg" />
+      <itunes:duration>24:53</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://tariel.me/podcasts/consti/cover.png" />
+    </item>
+  </channel>
+</rss>
