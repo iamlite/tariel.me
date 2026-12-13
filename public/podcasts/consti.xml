@@ -30,5 +30,45 @@
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://tariel.me/podcasts/consti/cover.png" />
     </item>
+    <item>
+      <title>Episode 2 — Characterization</title>
+      <description>Characterization: pith and substance, purpose and effects, incidental effects, colourability, and double aspect.</description>
+      <pubDate>Sun, 13 Dec 2026 17:47:35 GMT</pubDate>
+      <guid isPermaLink="false">https://tariel.me/podcasts/consti/ep2-characterization.mp3</guid>
+      <enclosure url="https://tariel.me/podcasts/consti/ep2-characterization.mp3" length="31944429" type="audio/mpeg" />
+      <itunes:duration>22:11</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://tariel.me/podcasts/consti/cover.png" />
+    </item>
+    <item>
+      <title>Episode 3 — Heads of Power</title>
+      <description>Heads of power: criminal law, trade and commerce in both branches, and POGG through national concern and emergency.</description>
+      <pubDate>Sun, 13 Dec 2026 17:48:35 GMT</pubDate>
+      <guid isPermaLink="false">https://tariel.me/podcasts/consti/ep3-heads-of-power.mp3</guid>
+      <enclosure url="https://tariel.me/podcasts/consti/ep3-heads-of-power.mp3" length="35415981" type="audio/mpeg" />
+      <itunes:duration>24:36</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://tariel.me/podcasts/consti/cover.png" />
+    </item>
+    <item>
+      <title>Episode 4 — Ancillary Powers and Immunity</title>
+      <description>Ancillary powers and interjurisdictional immunity: saving intruding provisions, and when a valid law cannot reach a protected federal core.</description>
+      <pubDate>Sun, 13 Dec 2026 17:49:35 GMT</pubDate>
+      <guid isPermaLink="false">https://tariel.me/podcasts/consti/ep4-ancillary-powers-and-immunity.mp3</guid>
+      <enclosure url="https://tariel.me/podcasts/consti/ep4-ancillary-powers-and-immunity.mp3" length="29537901" type="audio/mpeg" />
+      <itunes:duration>20:31</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://tariel.me/podcasts/consti/cover.png" />
+    </item>
+    <item>
+      <title>Episode 5 — Paramountcy and Full Run</title>
+      <description>Federal paramountcy, then a full division of powers run from validity through applicability to operability.</description>
+      <pubDate>Sun, 13 Dec 2026 17:50:35 GMT</pubDate>
+      <guid isPermaLink="false">https://tariel.me/podcasts/consti/ep5-paramountcy-and-full-run.mp3</guid>
+      <enclosure url="https://tariel.me/podcasts/consti/ep5-paramountcy-and-full-run.mp3" length="28846701" type="audio/mpeg" />
+      <itunes:duration>20:02</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://tariel.me/podcasts/consti/cover.png" />
+    </item>
   </channel>
 </rss>
