@@ -20,5 +20,15 @@
       <link>https://tariel.me/podcasts/torts.xml</link>
     </image>
     <itunes:category text="Education" />
+    <item>
+      <title>Episode 6 — Damages</title>
+      <description>Damages: compensatory, aggravated and punitive awards, the Andrews trilogy and the cap on non-pecuniary loss, collateral benefits, and fatal accidents.</description>
+      <pubDate>Wed, 16 Dec 2026 00:38:19 GMT</pubDate>
+      <guid isPermaLink="false">https://tariel.me/podcasts/torts/ep6-damages.mp3</guid>
+      <enclosure url="https://tariel.me/podcasts/torts/ep6-damages.mp3" length="16813677" type="audio/mpeg" />
+      <itunes:duration>17:31</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://tariel.me/podcasts/torts/cover.png" />
+    </item>
   </channel>
 </rss>

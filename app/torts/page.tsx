@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 
 const FEED_URL = 'https://tariel.me/podcasts/torts.xml'
 
-const episodes: string[] = []
+const episodes: string[] = ['Episode 6 — Damages']
 
 const buttonStyle: React.CSSProperties = {
   display: 'block',
