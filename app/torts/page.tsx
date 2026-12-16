@@ -15,7 +15,16 @@ export const metadata: Metadata = {
 
 const FEED_URL = 'https://tariel.me/podcasts/torts.xml'
 
-const episodes: string[] = ['Episode 6 — Damages']
+const episodes: string[] = [
+  'Episode 1 — Foundations and Assault',
+  'Episode 2 — Battery, Mental Suffering, False Imprisonment',
+  'Episode 3 — Land and Chattels',
+  'Episode 4 — Consent',
+  'Episode 5 — Self-Defence, Authority, Necessity',
+  'Episode 6 — Damages',
+  'Episode 7 — Purposes and Full Run',
+  'Episode 8 — Bonus: Nuisance, Vicarious, Defamation, Privacy'
+]
 
 const buttonStyle: React.CSSProperties = {
   display: 'block',
