@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tort Law Review</title>
+    <link>https://tariel.me/podcasts/torts.xml</link>
+    <atom:link href="https://tariel.me/podcasts/torts.xml" rel="self" type="application/rss+xml" />
+    <description>Alfred teaches Kiki tort law. Exam review on the intentional torts: trespass to the person, defences, vicarious and strict liability, and damages. Every doctrine stated properly first, then in plain words.</description>
+    <language>en</language>
+    <itunes:author>Tariel Davidashvili</itunes:author>
+    <itunes:owner>
+      <itunes:name>Tariel Davidashvili</itunes:name>
+    </itunes:owner>
+    <itunes:explicit>true</itunes:explicit>
+    <itunes:image href="https://tariel.me/podcasts/torts/cover.png" />
+    <image>
+      <url>https://tariel.me/podcasts/torts/cover.png</url>
+      <title>Tort Law Review</title>
+      <link>https://tariel.me/podcasts/torts.xml</link>
+    </image>
+    <itunes:category text="Education" />
+  </channel>
+</rss>
