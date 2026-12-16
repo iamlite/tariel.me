@@ -21,12 +21,82 @@
     </image>
     <itunes:category text="Education" />
     <item>
+      <title>Episode 1 — Foundations and Assault</title>
+      <description>Foundations and assault: what a tort is, the four requirements of every trespass — direct, voluntary, capacity, intent — transferred intent, the Goshen onus rule, and assault.</description>
+      <pubDate>Wed, 16 Dec 2026 01:48:00 GMT</pubDate>
+      <guid isPermaLink="false">https://tariel.me/podcasts/torts/ep1-foundations-and-assault.mp3</guid>
+      <enclosure url="https://tariel.me/podcasts/torts/ep1-foundations-and-assault.mp3" length="20984493" type="audio/mpeg" />
+      <itunes:duration>21:51</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://tariel.me/podcasts/torts/cover.png" />
+    </item>
+    <item>
+      <title>Episode 2 — Battery, Mental Suffering, False Imprisonment</title>
+      <description>Battery, intentional infliction of mental suffering, and false imprisonment: the plaintiff's three elements for battery, the onus shift to the defendant, and the complete-restraint rule.</description>
+      <pubDate>Wed, 16 Dec 2026 01:49:00 GMT</pubDate>
+      <guid isPermaLink="false">https://tariel.me/podcasts/torts/ep2-battery-mental-suffering-false-imprisonment.mp3</guid>
+      <enclosure url="https://tariel.me/podcasts/torts/ep2-battery-mental-suffering-false-imprisonment.mp3" length="17661741" type="audio/mpeg" />
+      <itunes:duration>18:24</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://tariel.me/podcasts/torts/cover.png" />
+    </item>
+    <item>
+      <title>Episode 3 — Land and Chattels</title>
+      <description>Trespass to land and the chattel torts: possession rather than ownership, entry and airspace, actionability without damage, and trespass to goods, detinue and conversion.</description>
+      <pubDate>Wed, 16 Dec 2026 01:50:00 GMT</pubDate>
+      <guid isPermaLink="false">https://tariel.me/podcasts/torts/ep3-land-and-chattels.mp3</guid>
+      <enclosure url="https://tariel.me/podcasts/torts/ep3-land-and-chattels.mp3" length="13935021" type="audio/mpeg" />
+      <itunes:duration>14:31</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://tariel.me/podcasts/torts/cover.png" />
+    </item>
+    <item>
+      <title>Episode 4 — Consent</title>
+      <description>Consent, the main defence to the intentional torts: the defendant's three-part test, consent by conduct in O'Brien v Cunard, consent in sport, medical consent, and intoxication.</description>
+      <pubDate>Wed, 16 Dec 2026 01:51:00 GMT</pubDate>
+      <guid isPermaLink="false">https://tariel.me/podcasts/torts/ep4-consent.mp3</guid>
+      <enclosure url="https://tariel.me/podcasts/torts/ep4-consent.mp3" length="15721389" type="audio/mpeg" />
+      <itunes:duration>16:23</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://tariel.me/podcasts/torts/cover.png" />
+    </item>
+    <item>
+      <title>Episode 5 — Self-Defence, Authority, Necessity</title>
+      <description>The remaining defences: self-defence and provocation, defence of property, legal authority and the shopkeeper's privilege, and necessity — every one on the defendant's onus.</description>
+      <pubDate>Wed, 16 Dec 2026 01:52:00 GMT</pubDate>
+      <guid isPermaLink="false">https://tariel.me/podcasts/torts/ep5-self-defence-authority-necessity.mp3</guid>
+      <enclosure url="https://tariel.me/podcasts/torts/ep5-self-defence-authority-necessity.mp3" length="15967149" type="audio/mpeg" />
+      <itunes:duration>16:38</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://tariel.me/podcasts/torts/cover.png" />
+    </item>
+    <item>
       <title>Episode 6 — Damages</title>
       <description>Damages: compensatory, aggravated and punitive awards, the Andrews trilogy and the cap on non-pecuniary loss, collateral benefits, and fatal accidents.</description>
       <pubDate>Wed, 16 Dec 2026 00:38:19 GMT</pubDate>
       <guid isPermaLink="false">https://tariel.me/podcasts/torts/ep6-damages.mp3</guid>
       <enclosure url="https://tariel.me/podcasts/torts/ep6-damages.mp3" length="16813677" type="audio/mpeg" />
       <itunes:duration>17:31</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://tariel.me/podcasts/torts/cover.png" />
+    </item>
+    <item>
+      <title>Episode 7 — Purposes and Full Run</title>
+      <description>The purposes of tort law — compensation, deterrence, punishment, vindication, corrective justice and loss distribution — shown through course cases, then a full fact pattern run start to finish.</description>
+      <pubDate>Wed, 16 Dec 2026 01:53:00 GMT</pubDate>
+      <guid isPermaLink="false">https://tariel.me/podcasts/torts/ep7-purposes-and-full-run.mp3</guid>
+      <enclosure url="https://tariel.me/podcasts/torts/ep7-purposes-and-full-run.mp3" length="16717869" type="audio/mpeg" />
+      <itunes:duration>17:25</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:image href="https://tariel.me/podcasts/torts/cover.png" />
+    </item>
+    <item>
+      <title>Episode 8 — Bonus: Nuisance, Vicarious, Defamation, Privacy</title>
+      <description>Bonus round: private and public nuisance, Rylands v Fletcher, vicarious liability, defamation and privacy — the topics that might not be on the paper, covered anyway.</description>
+      <pubDate>Wed, 16 Dec 2026 01:54:00 GMT</pubDate>
+      <guid isPermaLink="false">https://tariel.me/podcasts/torts/ep8-bonus-nuisance-vicarious-defamation-privacy.mp3</guid>
+      <enclosure url="https://tariel.me/podcasts/torts/ep8-bonus-nuisance-vicarious-defamation-privacy.mp3" length="24061101" type="audio/mpeg" />
+      <itunes:duration>25:04</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <itunes:image href="https://tariel.me/podcasts/torts/cover.png" />
     </item>
