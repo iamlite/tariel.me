@@ -20,5 +20,15 @@
       <link>https://tariel.me/podcasts/rheia.xml</link>
     </image>
     <itunes:category text="Kids &amp; Family" />
+    <item>
+      <title>The Great Toast Trampoline</title>
+      <description>Rheia, Tank, Cupcake and Bella bounce into a morning adventure.</description>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">https://tariel.me/podcasts/rheia/2026-12-22-the-great-toast-trampoline.mp3</guid>
+      <enclosure url="https://tariel.me/podcasts/rheia/2026-12-22-the-great-toast-trampoline.mp3" length="7283400" type="audio/mpeg" />
+      <itunes:duration>7:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://tariel.me/podcasts/rheia/cover.png" />
+    </item>
   </channel>
 </rss>
