@@ -1,7 +1,6 @@
-import { readFile } from 'node:fs/promises'
-import path from 'node:path'
 import type { Metadata } from 'next'
 import Image from 'next/image'
+import { readMetadata } from '@/lib/rheia'
 
 export const metadata: Metadata = {
   title: "Rheia's Morning Show — Subscribe",
@@ -20,14 +19,11 @@ const FEED_URL = 'https://tariel.me/podcasts/rheia.xml'
 
 async function episodeTitles(): Promise<string[]> {
   try {
-    const xml = await readFile(
-      path.join(process.cwd(), 'public', 'podcasts', 'rheia.xml'),
-      'utf8'
-    )
-    const items = xml.split('<item>').slice(1)
-    return items
-      .map((item) => item.match(/<title>([^<]+)<\/title>/)?.[1] ?? '')
-      .filter(Boolean)
+    const data = await readMetadata()
+    return data.episodes
+      .filter((e) => e.published)
+      .sort((a, b) => +new Date(b.pubDate) - +new Date(a.pubDate))
+      .map((e) => e.title)
   } catch {
     return []
   }
