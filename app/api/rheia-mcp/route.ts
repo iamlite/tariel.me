@@ -55,7 +55,8 @@ function authorized(req: Request): boolean {
   const key = process.env.RHEIA_MCP_API_KEY?.trim()
   if (!key) return false
   const header = req.headers.get('authorization') ?? ''
-  return header === `Bearer ${key}`
+  const alt = req.headers.get('x-rheia-key') ?? ''
+  return header.trim() === `Bearer ${key}` || alt.trim() === key
 }
 
 function rpc(id: unknown, result: unknown) {
