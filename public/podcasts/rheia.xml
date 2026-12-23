@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Rheia's Morning Show</title>
+    <link>https://tariel.me/podcasts/rheia.xml</link>
+    <atom:link href="https://tariel.me/podcasts/rheia.xml" rel="self" type="application/rss+xml" />
+    <description>A short morning story show for Rheia, with Tank, Cupcake, Bella and friends.</description>
+    <language>en</language>
+    <itunes:author>Tariel Davidashvili</itunes:author>
+    <itunes:owner>
+      <itunes:name>Tariel Davidashvili</itunes:name>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://tariel.me/podcasts/rheia/cover.png" />
+    <image>
+      <url>https://tariel.me/podcasts/rheia/cover.png</url>
+      <title>Rheia's Morning Show</title>
+      <link>https://tariel.me/podcasts/rheia.xml</link>
+    </image>
+    <itunes:category text="Kids &amp; Family" />
+  </channel>
+</rss>
