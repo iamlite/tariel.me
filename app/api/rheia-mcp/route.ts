@@ -235,13 +235,7 @@ export async function POST(req: Request) {
 
 export async function GET() {
   return Response.json(
-    {
-      name: 'rheia-morning-show MCP',
-      transport: 'streamable-http',
-      methods: 'POST JSON-RPC with Bearer key',
-      key_configured: Boolean(process.env.RHEIA_MCP_API_KEY),
-      key_length: process.env.RHEIA_MCP_API_KEY?.trim().length ?? 0
-    },
+    { name: 'rheia-morning-show MCP', transport: 'streamable-http', methods: 'POST JSON-RPC with Bearer key' },
     { status: 405 }
   )
 }
