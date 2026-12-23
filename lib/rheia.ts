@@ -1,4 +1,4 @@
-import { head, put } from '@vercel/blob'
+import { put } from '@vercel/blob'
 
 export interface RheiaEpisode {
   title: string
@@ -19,10 +19,11 @@ export interface RheiaMetadata {
 }
 
 const METADATA_PATH = 'episodes.json'
+const METADATA_URL =
+  'https://enbz7r2e6dha1x76.public.blob.vercel-storage.com/episodes.json'
 
 export async function readMetadata(): Promise<RheiaMetadata> {
-  const meta = await head(METADATA_PATH)
-  const res = await fetch(meta.url, { cache: 'no-store' })
+  const res = await fetch(`${METADATA_URL}?t=${Date.now()}`, { cache: 'no-store' })
   if (!res.ok) throw new Error(`episodes.json fetch failed: ${res.status}`)
   return (await res.json()) as RheiaMetadata
 }
